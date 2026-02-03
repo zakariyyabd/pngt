@@ -1,0 +1,15 @@
+{
+  "name": "SME DEPOT POINTAGE",
+  "short_name": "SME Depot",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2801/2801736.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
